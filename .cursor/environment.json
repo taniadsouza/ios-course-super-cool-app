@@ -1,0 +1,5 @@
+{
+  "name": "ios-course-super-cool-app (Swift toolchain)",
+  "user": "ubuntu",
+  "install": "bash .cursor/install.sh"
+}
